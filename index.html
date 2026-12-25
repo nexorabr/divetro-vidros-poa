@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>DIVETRO Vidros | Vidraçaria em Porto Alegre</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@75..100,700..900&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--g:#14171a;--g2:#1d2227;--r:#d4232b;--gelo:#eef1f2;--t:#14171a;--m:#5b646b;--pad:20px}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+body{font:400 17px/1.55 Manrope,sans-serif;color:var(--t);background:var(--gelo);padding-bottom:0}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:Anybody,sans-serif;font-stretch:80%;font-weight:800;line-height:1;text-transform:uppercase;letter-spacing:.01em}
+.w{max-width:1160px;margin:0 auto;padding:0 var(--pad)}
+section{padding:72px 0}
+.dark{background:var(--g);color:#fff}
+.kick{display:flex;align-items:center;gap:10px;font:700 13px/1 Manrope;letter-spacing:.16em;text-transform:uppercase;color:var(--r);margin-bottom:16px}
+.kick:before{content:"";width:12px;height:12px;background:var(--r);transform:rotate(45deg)}
+.dark .kick{color:#ff6a70}.dark .kick:before{background:#ff6a70}
+h2{font-size:clamp(38px,9vw,68px);margin-bottom:28px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 28px;background:var(--r);color:#fff;font:800 16px Manrope;text-decoration:none;letter-spacing:.02em;border-radius:2px;border:0;cursor:pointer}
+.btn.o{background:transparent;border:2px solid #fff}
+nav{position:sticky;top:0;z-index:20;background:var(--g);color:#fff;border-bottom:3px solid var(--r)}
+nav .w{display:flex;justify-content:space-between;align-items:center;min-height:62px}
+nav b{font:800 20px Anybody;font-stretch:80%;text-transform:uppercase;letter-spacing:.04em}
+nav b i{color:var(--r);font-style:normal}
+nav .btn{min-height:42px;padding:0 16px;font-size:14px}
+.hero{padding:0;background:var(--g);color:#fff}
+.hero .pic{aspect-ratio:4/3.4;overflow:hidden}
+.hero .pic img{width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.hero .tx{padding:36px var(--pad) 48px}
+.hero h1{font-size:clamp(44px,12.5vw,92px);margin-bottom:20px}
+.hero h1 em{font-style:normal;color:var(--r)}
+.hero p.l{font-size:19px;color:#cfd5d9;max-width:34em;margin-bottom:26px}
+.nota{display:flex;gap:14px;align-items:center;margin:0 0 28px;padding:14px 0;border-top:1px solid #39424a;border-bottom:1px solid #39424a}
+.nota strong{font:800 52px/1 Anybody;font-stretch:80%;color:#fff}
+.nota span{font-size:15px;color:#cfd5d9}.nota .st{color:#ffc247;letter-spacing:3px;font-size:18px;display:block}
+.hero .bt{display:flex;flex-direction:column;gap:12px}
+.hero .end{margin-top:22px;font-size:15px;color:#9aa4ab}
+@media(min-width:860px){.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:640px}.hero .pic{order:2;aspect-ratio:auto}.hero .tx{display:flex;flex-direction:column;justify-content:center;padding:64px 56px}.hero .bt{flex-direction:row}}
+.faixa{background:var(--r);color:#fff;padding:22px 0}
+.faixa .w{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 20px}
+.faixa b{display:block;font:800 30px/1 Anybody;font-stretch:80%;text-transform:uppercase}
+.faixa span{font-size:14px}
+@media(min-width:860px){.faixa .w{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.serv{display:grid;gap:22px;grid-template-columns:minmax(0,1fr)}
+.card{background:#fff;border-bottom:4px solid var(--g);display:flex;flex-direction:column}
+.card .im{aspect-ratio:4/3;overflow:hidden}
+.card .im img{width:100%;height:100%;object-fit:cover}
+.card .b{padding:22px 22px 26px;display:flex;flex-direction:column;gap:12px;flex:1}
+.card h3{font-size:30px}
+.card p{color:var(--m);font-size:16px}
+.card a{margin-top:auto;font-weight:800;color:var(--r);text-decoration:none;min-height:44px;display:flex;align-items:center}
+@media(min-width:760px){.serv{grid-template-columns:repeat(2,minmax(0,1fr))}.serv .card:last-child:nth-child(odd){grid-column:1/-1}}
+@media(min-width:1040px){.serv{grid-template-columns:repeat(3,minmax(0,1fr))}.serv .card:last-child:nth-child(odd){grid-column:auto}}
+.proj{display:grid;gap:36px;grid-template-columns:minmax(0,1fr);align-items:center}
+.proj .im{aspect-ratio:1;overflow:hidden;border-left:6px solid var(--r)}
+.proj .im img{width:100%;height:100%;object-fit:cover}
+.proj p{color:#cfd5d9;font-size:18px;margin-bottom:16px}
+@media(min-width:860px){.proj{grid-template-columns:repeat(2,minmax(0,1fr));gap:64px}}
+.gal{display:grid;gap:10px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.gal .im{overflow:hidden;aspect-ratio:1}
+.gal .im:nth-child(1){grid-column:1/-1;aspect-ratio:16/10}
+.gal .im:nth-child(6){grid-column:1/-1;aspect-ratio:16/10}
+.gal img{width:100%;height:100%;object-fit:cover}
+@media(min-width:860px){.gal{grid-template-columns:repeat(4,minmax(0,1fr))}.gal .im:nth-child(1){grid-column:span 2;grid-row:span 2;aspect-ratio:auto}.gal .im:nth-child(6){grid-column:span 2;aspect-ratio:2/1}}
+.pas{display:grid;gap:0;grid-template-columns:minmax(0,1fr);counter-reset:p}
+.pas li{list-style:none;padding:26px 0 26px 76px;border-top:1px solid #39424a;position:relative}
+.pas li:before{counter-increment:p;content:counter(p);position:absolute;left:0;top:20px;font:800 56px/1 Anybody;color:var(--r)}
+.pas h3{font-size:28px;margin-bottom:8px}.pas p{color:#cfd5d9}
+@media(min-width:860px){.pas{grid-template-columns:repeat(3,minmax(0,1fr));gap:36px}.pas li{padding:62px 0 0;border-top:3px solid var(--r)}.pas li:before{top:-2px;left:0;font-size:48px}}
+.rev{display:grid;gap:18px;grid-template-columns:minmax(0,1fr)}
+.rev blockquote{background:#fff;padding:26px 24px;border-left:6px solid var(--r);font-size:16px;white-space:pre-line}
+.rev .st{color:#e0961a;letter-spacing:3px;margin-bottom:10px;font-size:18px}
+.rev cite{display:block;margin-top:14px;font-style:normal;font-weight:800;font-size:15px}
+.rev cite span{font-weight:500;color:var(--m)}
+@media(min-width:860px){.rev{grid-template-columns:repeat(2,minmax(0,1fr))}.rev .gr{grid-column:1/-1}}
+form[data-pedido]{background:#fff;color:var(--t);padding:28px 22px;display:grid;gap:18px;border-top:6px solid var(--r)}
+form legend{font:800 26px Anybody;font-stretch:80%;text-transform:uppercase;margin-bottom:12px}
+fieldset{border:0;padding:0;display:grid;gap:10px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:620px){fieldset{grid-template-columns:repeat(2,minmax(0,1fr))}}
+form label{display:flex;gap:12px;align-items:center;min-height:52px;padding:0 16px;border:2px solid #cfd5d9;font-weight:700;cursor:pointer}
+form label.d{display:block;border:0;padding:0;min-height:0;cursor:auto;font-size:15px}
+form input[type=checkbox]{width:22px;height:22px;accent-color:var(--r)}
+form label:has(input[type=checkbox]:checked){border-color:var(--r);background:#fdeeee}
+form label:has(:focus-visible){outline:3px solid var(--g);outline-offset:2px}
+form input[type=text]{width:100%;min-height:52px;padding:0 14px;font:inherit;border:2px solid #cfd5d9;margin-top:6px;border-radius:0}
+[data-msg]{background:var(--gelo);padding:16px;font-size:15px;border-left:4px solid var(--g)}
+form .btn{width:100%}
+.pedido{display:grid;gap:30px;grid-template-columns:minmax(0,1fr)}
+.pedido p.i{color:#cfd5d9;font-size:18px}
+@media(min-width:900px){.pedido{grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:56px;align-items:start}}
+details{background:#fff;border-bottom:1px solid #cfd5d9}
+summary{padding:22px 20px;font-weight:800;cursor:pointer;list-style:none;min-height:60px;display:flex;justify-content:space-between;gap:12px}
+summary::after{content:"+";color:var(--r);font-size:26px;line-height:1}
+details[open] summary::after{content:"−"}
+details p{padding:0 20px 22px;color:var(--m)}
+.hor{display:grid;gap:36px;grid-template-columns:minmax(0,1fr)}
+.hor table{width:100%;border-collapse:collapse}
+.hor td{padding:13px 0;border-bottom:1px solid #39424a}.hor td:last-child{text-align:right;font-weight:700}
+.hor address{font-style:normal;font-size:20px;margin-bottom:22px}
+@media(min-width:860px){.hor{grid-template-columns:repeat(2,minmax(0,1fr));gap:64px}}
+footer{background:#0c0e10;color:#9aa4ab;padding:28px 0 100px;font-size:14px}
+.fixo{position:fixed;left:12px;right:12px;bottom:12px;z-index:30;transform:translateY(170%);transition:transform .3s}
+.fixo.on{transform:none}
+.fixo .btn{width:100%;box-shadow:0 6px 20px rgba(0,0,0,.35)}
+@media(min-width:860px){.fixo{display:none}footer{padding-bottom:28px}}
+@media(prefers-reduced-motion:reduce){.fixo{transition:none}}
+</style></head><body>
+<nav><div class="w"><b>Di<i>Vetro</i></b><a class="btn" data-btn data-botao-topo href="https://wa.me/5551991940061?text=Oi%2C%20DIVETRO!%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener">Orçamento</a></div></nav>
+
+<header class="hero">
+ <div class="pic"><img src="img/hero-f0.jpg" alt="Casa com sacada de guarda-corpo de vidro instalado pela DIVETRO" width="1200" height="1405" fetchpriority="high"></div>
+ <div class="tx">
+  <h1 data-abre="0">Vidro e alumínio <em>em Porto Alegre</em></h1>
+  <p class="l" data-abre="1">Guarda-corpo, box, divisórias, fechamento de varanda e esquadrias. Projeto personalizado, instalação cuidadosa e atendimento do primeiro contato ao fim da obra.</p>
+  <div class="nota" data-abre="2"><strong>5,0</strong><span><i class="st">★★★★★</i>122 avaliações no Google</span></div>
+  <div class="bt" data-cta-topo data-abre="3"><a class="btn" data-btn href="https://wa.me/5551991940061?text=Oi%2C%20DIVETRO!%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener">Pedir orçamento no WhatsApp</a></div>
+  <p class="end" data-abre="4">Av. Minas Gerais, 174 · Sarandi, Porto Alegre</p>
+ </div>
+</header>
+
+<div class="faixa"><div class="w">
+ <div><b>5,0</b><span>nota no Google</span></div>
+ <div><b>122</b><span>avaliações de clientes</span></div>
+ <div><b>Seg a sex</b><span>das 8h às 18h</span></div>
+ <div><b>Sarandi</b><span>Porto Alegre, RS</span></div>
+</div></div>
+
+<section id="servicos"><div class="w">
+ <p class="kick">O que fazemos</p><h2>Serviços em vidro e alumínio</h2>
+ <div class="serv">
+  <article class="card"><div class="im"><img loading="lazy" src="img/guarda.jpg" alt="Guarda-corpo de vidro em escada" width="1020" height="700"></div><div class="b"><h3>Guarda-corpo de vidro</h3><p>Escadas e mezaninos com vidro e perfil preto, leves e seguros.</p><a data-btn href="https://wa.me/5551991940061?text=Oi%2C%20DIVETRO!%20Quero%20or%C3%A7amento%20de%20guarda-corpo%20de%20vidro." target="_blank" rel="noopener">Pedir orçamento →</a></div></article>
+  <article class="card"><div class="im"><img loading="lazy" src="img/sacada.jpg" alt="Sacada com guarda-corpo de vidro" width="880" height="480"></div><div class="b"><h3>Sacadas e varandas</h3><p>Fechamento e proteção de sacada com acabamento impecável, como contam os clientes.</p><a data-btn href="https://wa.me/5551991940061?text=Oi%2C%20DIVETRO!%20Quero%20or%C3%A7amento%20para%20minha%20sacada." target="_blank" rel="noopener">Pedir orçamento →</a></div></article>
+  <article class="card"><div class="im"><img loading="lazy" src="img/varanda.jpg" alt="Área gourmet com fechamento de vidro" width="900" height="748"></div><div class="b"><h3>Fechamento em vidro</h3><p>Áreas de convivência abertas para o jardim, protegidas do vento e da chuva.</p><a data-btn href="https://wa.me/5551991940061?text=Oi%2C%20DIVETRO!%20Quero%20or%C3%A7amento%20de%20fechamento%20em%20vidro." target="_blank" rel="noopener">Pedir orçamento →</a></div></article>
+  <article class="card"><div class="im"><img loading="lazy" src="img/divisoria.jpg" alt="Divisórias de vidro em escritório" width="700" height="700"></div><div class="b"><h3>Divisórias de vidro</h3><p>Escritórios e lojas com ambientes separados e muita luz.</p><a data-btn href="https://wa.me/5551991940061?text=Oi%2C%20DIVETRO!%20Quero%20or%C3%A7amento%20de%20divis%C3%B3rias%20de%20vidro." target="_blank" rel="noopener">Pedir orçamento →</a></div></article>
+  <article class="card"><div class="im"><img loading="lazy" src="img/esquadria.jpg" alt="Esquadrias de alumínio e vidro" width="780" height="560"></div><div class="b"><h3>Esquadrias de alumínio</h3><p>Janelas e portas de alumínio preto com vidro, do térreo ao andar de cima.</p><a data-btn href="https://wa.me/5551991940061?text=Oi%2C%20DIVETRO!%20Quero%20or%C3%A7amento%20de%20esquadrias%20de%20alum%C3%ADnio." target="_blank" rel="noopener">Pedir orçamento →</a></div></article>
+ </div>
+</div></section>
+
+<section class="dark"><div class="w proj">
+ <div class="im" data-entra="foto"><div class="pic"><img loading="lazy" src="img/fachada.jpg" alt="Fachada com esquadrias de alumínio e vidro" width="1080" height="1080"></div></div>
+ <div><p class="kick">Projeto personalizado</p><h2>Cada obra é medida e feita para o seu espaço</h2>
+ <p>Uma cliente descreveu assim: um projeto super personalizado, com o box entregue antes do prazo combinado.</p>
+ <p>Você manda fotos e medidas pelo WhatsApp e a equipe retorna com o orçamento.</p>
+ <a class="btn" data-btn href="https://wa.me/5551991940061?text=Oi%2C%20DIVETRO!%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener">Falar no WhatsApp</a></div>
+</div></section>
+
+<section><div class="w">
+ <p class="kick">Trabalhos feitos</p><h2>Obras da DIVETRO</h2>
+ <div class="gal">
+  <div class="im"><img loading="lazy" src="img/varanda-larga.jpg" alt="Varanda fechada com vidro" width="1200" height="675"></div>
+  <div class="im"><img loading="lazy" src="img/escada.jpg" alt="Escada com guarda-corpo" width="1080" height="1080"></div>
+  <div class="im"><img loading="lazy" src="img/torre.jpg" alt="Sacadas de vidro na fachada" width="819" height="1000"></div>
+  <div class="im"><img loading="lazy" src="img/escritorio.jpg" alt="Escritório com vidro" width="1080" height="1080"></div>
+  <div class="im"><img loading="lazy" src="img/alto.jpg" alt="Janelas amplas de alumínio" width="780" height="600"></div>
+  <div class="im"><img loading="lazy" src="img/hero-f0.jpg" alt="Casa com vidro na sacada" width="1200" height="1405" style="object-position:50% 45%"></div>
+ </div>
+</div></section>
+
+<section class="dark"><div class="w">
+ <p class="kick">Como funciona</p><h2>Três passos até a obra</h2>
+ <ol class="pas" style="padding:0">
+  <li><h3>Mande a mensagem</h3><p>Chame no WhatsApp e conte o que precisa, com fotos e medidas se tiver.</p></li>
+  <li><h3>Receba o orçamento</h3><p>A equipe analisa o seu pedido e passa o orçamento.</p></li>
+  <li><h3>Instalação</h3><p>Combinado o serviço, a equipe instala e deixa tudo limpo.</p></li>
+ </ol>
+</div></section>
+
+<section><div class="w">
+ <p class="kick">Avaliações no Google</p><h2>Quem deu 5 estrelas</h2>
+ <div class="rev">
+  <blockquote class="gr"><div class="st">★★★★★</div>Quero deixar registrado o quanto fiquei satisfeita com o trabalho da di Vetro. Desde o primeiro contato, a equipe demonstrou profissionalismo, educação e comprometimento. Foram extremamente pontuais, cuidadosos em cada detalhe e entregaram um serviço impecável na minha sacada. Retiram meu tapete para não sujar, e limparam a sujeira que fizeram ( isso faz toda a diferença).
+
+Hoje em dia é raro encontrar empresas que realmente unem qualidade, organização e respeito com o cliente e a di Vetro conseguiu superar minhas expectativas em todos esses pontos. O acabamento ficou excelente, o atendimento foi impecável e toda a execução transmitiu confiança e competência.
+
+Sem dúvida, uma empresa que honra o que promete. Recomendo de olhos fechados para quem procura qualidade, responsabilidade e um serviço feito com excelência.<cite>Barbara J. <span>no Google</span></cite></blockquote>
+  <blockquote><div class="st">★★★★★</div>A Luciana nos atendeu de forma super prestativa e ágil. Realizaram um projeto super personalizado e entregaram antes do prazo acordado, nosso box ficou lindo, foi o toque final para o projeto do banheiro. Tudo com muita qualidade e bem acabado.<cite>Isadora L. <span>no Google</span></cite></blockquote>
+  <blockquote><div class="st">★★★★★</div>Trabalhamos com a Lu há anos no escritório e recomendamos de olhos fechados! Além da qualidade dos produtos e da instalação, destacamos principalmente a excelência no atendimento, tanto no pré quanto no pós-venda. É uma equipe parceira, atenciosa e comprometida, que transmite segurança e faz toda a diferença no dia a dia dos nossos projetos. Uma parceria que temos prazer em manter e indicar!<cite>Carolina G. <span>no Google</span></cite></blockquote>
+  <blockquote><div class="st">★★★★★</div>Excelente atendimento, do primeiro contato até a finalização da instalação. Empresa competente, ágil, entregaram antes do prazo , produto de qualidade. A equipe extremamente atenciosos , organizados e caprichosos, nos passaram todos os cuidados e informações sobre os produtos. Indicaremos sempre ! Gratidão pelo atendimento 🙏<cite>Sandra P. <span>no Google</span></cite></blockquote>
+  <blockquote><div class="st">★★★★★</div>Trabalho maravilhoso de qualidade 👏🏽💯
+Profissionais excelentes, atendimento top!<cite>Aline S. <span>no Google</span></cite></blockquote>
+ </div>
+</div></section>
+
+<section class="dark" id="orcamento"><div class="w pedido">
+ <div><p class="kick">Monte o seu orçamento</p><h2>Escolha o serviço e chame no WhatsApp</h2><p class="i">A mensagem já vai escrita. É só enviar e a equipe responde.</p></div>
+ <form data-pedido="5551991940061" data-oi="Oi, DIVETRO! Vim pelo site e quero orçamento de" data-verbo="pedir" data-vazio="vidros e esquadrias" data-fim="Pode me passar um orçamento?">
+  <fieldset><legend>O que você precisa?</legend>
+   <label><input type="checkbox" value="guarda-corpo de vidro">Guarda-corpo de vidro</label>
+   <label><input type="checkbox" value="box de banheiro">Box de banheiro</label>
+   <label><input type="checkbox" value="sacada ou varanda">Sacada ou varanda</label>
+   <label><input type="checkbox" value="fechamento em vidro">Fechamento em vidro</label>
+   <label><input type="checkbox" value="divisórias de vidro">Divisórias de vidro</label>
+   <label><input type="checkbox" value="esquadrias de alumínio">Esquadrias de alumínio</label>
+  </fieldset>
+  <label class="d" for="det">Bairro e o que precisa<input id="det" type="text" maxlength="160" placeholder="Ex.: Sarandi, sacada de 3 metros"></label>
+  <p data-msg aria-live="polite">Oi, DIVETRO! Vim pelo site e quero orçamento de vidros e esquadrias. Pode me passar um orçamento?</p>
+  <a class="btn" data-btn data-envia href="https://wa.me/5551991940061" target="_blank" rel="noopener">Enviar no WhatsApp</a>
+ </form>
+</div></section>
+
+<section><div class="w">
+ <p class="kick">Dúvidas</p><h2>Perguntas frequentes</h2>
+ <details><summary>Como peço um orçamento?</summary><p>Pelo WhatsApp (51) 99194-0061. Conte o que precisa e, se puder, mande fotos e medidas do local.</p></details>
+ <details><summary>Onde vocês ficam?</summary><p>Na Av. Minas Gerais, 174, bairro Sarandi, em Porto Alegre. Pergunte no WhatsApp se atendem o seu bairro.</p></details>
+ <details><summary>Qual o horário de atendimento?</summary><p>De segunda a sexta, das 8h às 18h. Sábado e domingo fechado.</p></details>
+ <details><summary>Quanto custa?</summary><p>Cada projeto é feito sob medida. Mande sua mensagem no WhatsApp para receber o valor.</p></details>
+ <details><summary>Quais serviços vocês fazem?</summary><p>Guarda-corpo, box, sacadas e varandas, fechamento em vidro, divisórias e esquadrias de alumínio e vidro. Para outros pedidos, pergunte no WhatsApp.</p></details>
+</div></section>
+
+<section class="dark"><div class="w hor">
+ <div><p class="kick">Onde estamos</p><h2>Horário e endereço</h2>
+  <address>Av. Minas Gerais, 174<br>Sarandi, Porto Alegre - RS<br>CEP 91110-480</address>
+  <a class="btn" data-btn href="https://wa.me/5551991940061?text=Oi%2C%20DIVETRO!%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener">(51) 99194-0061</a></div>
+ <table><tr><td>Segunda a sexta</td><td>08:00 – 18:00</td></tr><tr><td>Sábado</td><td>Fechado</td></tr><tr><td>Domingo</td><td>Fechado</td></tr></table>
+</div></section>
+<footer><div class="w">DIVETRO Vidros · Porto Alegre, RS · Instagram @divetrovidrospoa</div></footer>
+<div class="fixo" id="fx"><a class="btn" data-btn href="https://wa.me/5551991940061?text=Oi%2C%20DIVETRO!%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener">Pedir orçamento no WhatsApp</a></div>
+<script>addEventListener('scroll',()=>document.getElementById('fx').classList.toggle('on',scrollY>700),{passive:true})</script>
+<script src="kit.js" defer></script>
+</body></html>
